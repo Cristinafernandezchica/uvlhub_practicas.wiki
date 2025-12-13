@@ -14,7 +14,7 @@
 ---
 
 <details>
-<summary>🏠 Inicio</summary>
+<summary>🏠 <a href="Home">Inicio</a></summary>
 
 - [Bienvenida](Home#bienvenida)
 - [Miembros del equipo](Home#miembros-del-equipo)
@@ -65,15 +65,10 @@
 
 </details>
 
-</details>
 
-</details>
-
-<details> <!-- Nivel 1: Sección principal -->
+<details>
 <summary><strong>⚙️ INFRAESTRUCTURA & DESPLIEGUE</strong></summary>
-
-<details> <!-- Nivel 2: Docker (dentro de Infraestructura) -->
-<summary>🐳 Configuración Docker</summary>
+- [Configuración Docker](Configuración-de-contenedores-docker#resumen-de-configuración-para-despliegue-local-con-docker)
 
 - [📋 Resumen de configuración](Configuración-de-contenedores-docker#resumen-de-configuración-para-despliegue-local-con-docker)
 - [⚙️ 1. Configuración del archivo .env](Configuración-de-contenedores-docker#1-configuración-del-archivo-envdockerexample)
