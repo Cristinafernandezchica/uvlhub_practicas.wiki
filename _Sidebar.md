@@ -1,7 +1,7 @@
 <!-- _sidebar.md -->
 <div align="center">
 
-# Documentación del Proyecto
+#### Documentación del Proyecto
 
 </div>
 
