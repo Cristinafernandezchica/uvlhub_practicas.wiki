@@ -23,7 +23,7 @@
 </details>
 
 <details>
-<summary>📄 Documento del Proyecto</summary>
+<summary>📄 <a href="Documento-del-proyecto">Documento del Proyecto</a></summary>
 
 - [Indicadores del proyecto](Documento-del-proyecto#1-indicadores-del-proyecto)
 - [Integración con otros equipos](Documento-del-proyecto#2-integración-con-otros-equipos)
@@ -52,7 +52,7 @@
 </details>
 
 <details>
-<summary>📓 Diario del Equipo</summary>
+<summary>📓 <a href="Diario-del-equipo">Diario del Equipo</a></summary>
 
 - [Miembros del grupo](Diario-del-equipo#miembros-del-grupo)
 - [Resumen de reuniones](Diario-del-equipo#resumen-de-total-de-reuniones-empleadas-en-el-equipo)
@@ -67,112 +67,66 @@
 
 
 <details>
-<summary><strong>⚙️ INFRAESTRUCTURA & DESPLIEGUE</strong></summary>
-- [Configuración Docker](Configuración-de-contenedores-docker#resumen-de-configuración-para-despliegue-local-con-docker)
+<summary>⚙️ <a href="Configuración-de-contenedores-docker-para-ejecución-en-local">Configuración Docker Local</a></summary>
 
-- [📋 Resumen de configuración](Configuración-de-contenedores-docker#resumen-de-configuración-para-despliegue-local-con-docker)
-- [⚙️ 1. Configuración del archivo .env](Configuración-de-contenedores-docker#1-configuración-del-archivo-envdockerexample)
-- [🔧 2. Creación y levantamiento](Configuración-de-contenedores-docker#2-creación-y-levantamiento-de-contenedores)
-  - [📦 Crear contenedores](Configuración-de-contenedores-docker#crear-los-contenedores)
-  - [🚀 Levantar contenedores](Configuración-de-contenedores-docker#levantar-los-contenedores)
-- [🌐 3. Acceso a la aplicación](Configuración-de-contenedores-docker#3-acceso-a-la-aplicación-en-local)
+  - [Configuración del archivo .env](Configuración-de-contenedores-docker-para-ejecución-en-local#1-configuración-del-archivo-envdockerexample)
+  - [Creación y levantamiento](Configuración-de-contenedores-docker-para-ejecución-en-local#2-creación-y-levantamiento-de-contenedores)
+     - [Crear contenedores](Configuración-de-contenedores-docker-para-ejecución-en-local#crear-los-contenedores)
+     - [Levantar contenedores](Configuración-de-contenedores-docker-para-ejecución-en-local#levantar-los-contenedores)
+  - [Acceso a la aplicación](Configuración-de-contenedores-docker-para-ejecución-en-local#3-acceso-a-la-aplicación-en-local)
 
 </details>
 
 <details>
-<summary>💻 Configuración Vagrant</summary>
+<summary>💻 <a href="Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local">Configuración Vagrant</a></summary>
 
-- [📋 Resumen de configuración](Configuración-de-máquina-virtual-Vagrant#resumen-de-configuración-y-despliegue-local-con-vagrant)
-- [🔧 1. Preparación del entorno](Configuración-de-máquina-virtual-Vagrant#1-preparación-del-entorno-local)
-  - [⚙️ 1.1 Configuración .env](Configuración-de-máquina-virtual-Vagrant#11-configuración-del-archivo-env)
-- [🖥️ 2. Creación de VM](Configuración-de-máquina-virtual-Vagrant#2-creación-y-aprovisionamiento-de-la-vm)
-  - [🚀 2.1 Levantar VM](Configuración-de-máquina-virtual-Vagrant#21-levantar-y-aprovisionar-la-vm)
-  - [🔄 2.2 Reaprovisionamiento](Configuración-de-máquina-virtual-Vagrant#22-reaprovisionamiento)
-- [⚠️ 3. Solución de errores](Configuración-de-máquina-virtual-Vagrant#3-solución-de-errores-críticos-del-host-vmxkvm)
-- [🔁 4. Reintentar comando](Configuración-de-máquina-virtual-Vagrant#3-reintentar-el-comando-vagrant)
-- [🌐 5. Acceso a la aplicación](Configuración-de-máquina-virtual-Vagrant#4-acceso-a-la-aplicación-en-local)
+- [Preparación del entorno](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#1-preparación-del-entorno-local)
+  - [Configuración .env](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#11-configuración-del-archivo-env)
+- [Creación de VM](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#2-creación-y-aprovisionamiento-de-la-vm)
+  - [Levantar VM](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#21-levantar-y-aprovisionar-la-vm)
+  - [Reaprovisionamiento](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#22-reaprovisionamiento)
+- [Solución de errores](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#3-solución-de-errores-críticos-del-host-vmxkvm)
+- [Acceso a la aplicación](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#4-acceso-a-la-aplicación-en-local)
 
 </details>
 
 <details>
-<summary>🔧 Hook de Commits</summary>
+<summary>🔧 <a href="Configuración-del-hook-de-commits-Conventional-Commits">Hook de Commits</a></summary>
 
-- [⚙️ Configuración general](Configuración-del-hook-de-commits)
-- [🔍 Detalles de implementación](Configuración-del-hook-de-commits#detalles-de-implementación)
 
 </details>
+
+
+<details>
+<summary>⚡ <a href="CI-CD">CI CD</a></summary>
+
+- [Introducción general](CI-CD#introducción-general)
+- [Variables y acciones comunes relevantes](CI-CD#variables-y-acciones-comunes-relevantes)
+- [Descripción específica de cada workflow](CI-CD#descripción-específica-de-cada-workflow)
+  - [CI_pytest.yml](CI-CD#ci_pytestyml)
+  - [CI_lint.yml](CI-CD#ci_lintyml)
+  - [CI_codacy.yml](CI-CD#ci_codacymyml)
+  - [CI_ansible.yml](CI-CD#ci_ansiblemyml)
+- [Conclusión](CI-CD#conclusión)
 
 </details>
 
 <details>
-<summary><strong>🔄 CI/CD & RELEASES</strong></summary>
+<summary>🏷️ <a href="Workflow-Release-and-Tag">Workflow Release and Tag</a></summary>
 
-<details>
-<summary>⚡ CI CD</summary>
-
-- [🔧 Configuración general](CI-CD)
-- [🔄 Workflows principales](CI-CD#workflows-principales)
-- [🧪 Integración continua](CI-CD#integración-continua)
-
-</details>
-
-<details>
-<summary>🏷️ Workflow Release and Tag</summary>
-
-- [🚀 Funcionamiento](Workflow-Release-and-Tag#funcionamiento)
-- [🔧 Trigger del workflow](Workflow-Release-and-Tag#trigger-del-workflow)
-- [📦 Versionado](Workflow-Release-and-Tag#versionado)
+- [Funcionamiento](Workflow-Release-and-Tag#funcionamiento)
+  - [Trigger del workflow](Workflow-Release-and-Tag#trigger-del-workflow)
+  - [Versionado](Workflow-Release-and-Tag#versionado)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>🧪 TESTING & CALIDAD</strong></summary>
-
-<details>
-<summary>✅ Tests Realizados</summary>
+<summary>✅ <a href="Tests-realizados-por-el-equipo">Tests Realizados por el equipo</a></summary>
 
 - [👤 Cristina Fernández Chica](Tests-realizados-por-el-equipo#cristina-fernández-chica)
 - [👤 Ángel Amo Sánchez](Tests-realizados-por-el-equipo#ángel-amo-sánchez)
-- [📊 Resumen de pruebas](Tests-realizados-por-el-equipo#resumen-de-pruebas)
-- [🎯 Cobertura de tests](Tests-realizados-por-el-equipo#cobertura-de-tests)
-
-</details>
-
-</details>
-
----
-
-<details>
-<summary><strong>🚀 ACCESOS RÁPIDOS POR ROL</strong></summary>
-
-<details>
-<summary>👤 Nuevos miembros</summary>
-
-1. [🏠 Home](Home)
-2. [📄 Documento del proyecto](Documento-del-proyecto)
-3. [🐳 Configuración Docker](Configuración-de-contenedores-docker)
-4. [📓 Diario del equipo](Diario-del-equipo)
-
-</details>
-
-<details>
-<summary>👨💻 Desarrolladores</summary>
-
-1. [⚡ CI CD](CI-CD)
-2. [🔧 Hook de commits](Configuración-del-hook-de-commits)
-3. [💻 Configuración Vagrant](Configuración-de-máquina-virtual-Vagrant)
-4. [✅ Tests realizados](Tests-realizados-por-el-equipo)
-
-</details>
-
-<details>
-<summary>👔 Responsables de release</summary>
-
-1. [🏷️ Workflow Release](Workflow-Release-and-Tag)
-2. [🐳 Configuración Docker](Configuración-de-contenedores-docker)
-3. [📊 Tests realizados](Tests-realizados-por-el-equipo)
 
 </details>
 
@@ -182,7 +136,5 @@
 
 <div align="center">
 <small>
-📅 Última actualización: $(date) | 
-📞 [Reportar problema](https://github.com/tu-usuario/cerveza-hub/issues)
-</small>
+📥<a href="https://docs.google.com/forms/d/e/1FAIpQLScwQkqQGxynOu-uB2ipcGayPQxH8K4aOa9jgo-Pb96t1WEEUg/viewform">Solicitud de cambio</a>
 </div>
