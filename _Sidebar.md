@@ -1,9 +1,6 @@
 <!-- _sidebar.md -->
 <div align="center">
-
-# 🍺 **Cerveza Hub 1**
-*Documentación del Proyecto*
-
+Documentación del Proyecto
 </div>
 
 ---
@@ -130,6 +127,8 @@
 ---
 
 <div align="center">
+
+ 🍺 **Cerveza Hub 1**
 
 [![Aplicación desplegada](https://img.shields.io/badge/Alhambra1925-blue)](https://cerveza-hub-latest.onrender.com/)
 [![Preproducción](https://img.shields.io/badge/preproducción-primary)](https://cerveza-hub-1.onrender.com/)
