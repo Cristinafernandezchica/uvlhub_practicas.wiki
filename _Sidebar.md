@@ -4,11 +4,6 @@
 # 🍺 **Cerveza Hub 1**
 *Documentación del Proyecto*
 
-[![Aplicación desplegada](https://img.shields.io/badge/Alhambra1925-blue)](https://cerveza-hub-latest.onrender.com/)
-[![Preproducción](https://img.shields.io/badge/preproducción-primary)](https://cerveza-hub-1.onrender.com/)
-[![Imagen Docker](https://img.shields.io/badge/docker-orange)](https://hub.docker.com/r/ivamirbal/cerveza-hub/tags)
-
-
 </div>
 
 ---
@@ -135,6 +130,11 @@
 ---
 
 <div align="center">
+
+[![Aplicación desplegada](https://img.shields.io/badge/Alhambra1925-blue)](https://cerveza-hub-latest.onrender.com/)
+[![Preproducción](https://img.shields.io/badge/preproducción-primary)](https://cerveza-hub-1.onrender.com/)
+[![Imagen Docker](https://img.shields.io/badge/docker-orange)](https://hub.docker.com/r/ivamirbal/cerveza-hub/tags)
+
 <small>
 📥<a href="https://docs.google.com/forms/d/e/1FAIpQLScwQkqQGxynOu-uB2ipcGayPQxH8K4aOa9jgo-Pb96t1WEEUg/viewform">Solicitud de cambio</a>
 </div>
