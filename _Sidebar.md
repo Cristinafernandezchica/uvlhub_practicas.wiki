@@ -136,4 +136,5 @@ Documentación del Proyecto
 
 <small>
 📥<a href="https://docs.google.com/forms/d/e/1FAIpQLScwQkqQGxynOu-uB2ipcGayPQxH8K4aOa9jgo-Pb96t1WEEUg/viewform">Solicitud de cambio</a>
+📅 Última actualización: $(date) <br>
 </div>
