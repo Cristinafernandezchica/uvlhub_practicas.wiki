@@ -8,7 +8,7 @@
 ---
 
 <details>
-<summary style="font-size: 1.1em;">🏠 <a href="Home">Inicio</a></summary>
+<summary style="font-size: 4.1em;">🏠 <a href="Home">Inicio</a></summary>
 
 - [Bienvenida](Home#bienvenida)
 - [Miembros del equipo](Home#miembros-del-equipo)
